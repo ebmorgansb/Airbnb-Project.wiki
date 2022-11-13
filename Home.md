@@ -6,3 +6,5 @@ Welcome to the AirBeeBs wiki!
 
 [Feature List](https://github.com/ebmorgansb/Airbnb-Project/wiki/Feature-List)
 
+[Redux Shape](https://github.com/ebmorgansb/Airbnb-Project/wiki/Redux-Shape)
+
