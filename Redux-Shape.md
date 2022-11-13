@@ -1,40 +1,40 @@
-store = {
-//Get all spots
-{
-  session: {
-    user: {userData}
-  },
+`store = {`
+`//Get all spots`
+`{`
+  `session: {`
+    `user: {userData}`
+  `},`
 
-  spot: {
-    spotId: {spotData}
-   },
+  `spot: {`
+    `spotId: {spotData}`
+   `},`
 
-  review: {}
-}
+  `review: {}`
+`}`
 
-//One Spot
-{
-  session: {
-    user: {
-           [userInfo]
-    }
-  },
-  spot: {
-    spotId: {
-      [spotInfo]
-      SpotImages: [
-        {
-          [spotImageInfo]
-        },
-      ],
-      User: {
-             [userInfo]
-      },
-    }
-  },
-  review: [
-[reviewInfo]
-]
-}
+`//One Spot`
+`{`
+  `session: {`
+    `user: {`
+           `[userInfo]`
+    `}`
+  `},`
+  `spot: {`
+    `spotId: {`
+      `[spotInfo]`
+      `SpotImages: [`
+        `{`
+          `[spotImageInfo]`
+        `},`
+      `],`
+      `User: {`
+             `[userInfo]`
+      `},`
+    `}`
+  `},`
+  `review: [`
+`[reviewInfo]`
+`]`
+`}`
 
-}
+`}`
