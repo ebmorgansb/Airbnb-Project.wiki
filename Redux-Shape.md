@@ -1,3 +1,5 @@
+
+```javascript
 store = {
 //Get all spots
 {
@@ -38,3 +40,4 @@ store = {
 }
 
 }
+```
