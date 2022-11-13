@@ -1,3 +1,6 @@
 Welcome to the AirBeeBs wiki!
 
 [API Routes](https://github.com/ebmorgansb/Airbnb-Project/blob/main/docs/API-docs-AirBnB.md)
+
+[Database Schema](https://github.com/ebmorgansb/Airbnb-Project/wiki/Database-Schema)
+
